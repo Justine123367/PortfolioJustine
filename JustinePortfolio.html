@@ -1,0 +1,1443 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Justine Mendoza | Video Editor Portfolio</title>
+    <meta
+      name="description"
+      content="Justine Mendoza is a job-ready video editor portfolio candidate for entry-level and junior video editor roles, with work in wedding highlights, business ads, commercial videos, and short-form social content."
+    />
+    <meta
+      name="keywords"
+      content="Justine Mendoza, video editor, junior video editor, entry-level video editor, CapCut editor, wedding highlight editor, business ads, social media video editor"
+    />
+    <meta name="author" content="Justine Mendoza" />
+    <meta name="robots" content="index, follow" />
+    <meta property="og:title" content="Justine Mendoza | Video Editor Portfolio" />
+    <meta
+      property="og:description"
+      content="Job application portfolio for video editing roles, featuring wedding highlights, business advertisements, commercial videos, and short-form social content."
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:image" content="justine-mendoza-photo.jpg" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Justine Mendoza | Video Editor Portfolio" />
+    <meta
+      name="twitter:description"
+      content="Clean, employment-focused video editing portfolio by Justine Mendoza."
+    />
+    <style>
+      :root {
+        --ink: #111827;
+        --muted: #5b6472;
+        --line: #dde3ea;
+        --paper: #fbfcfe;
+        --panel: #ffffff;
+        --teal: #087f8c;
+        --coral: #d95d39;
+        --gold: #c7962f;
+        --black: #0b0f14;
+        --shadow: 0 18px 42px rgba(17, 24, 39, 0.12);
+      }
+
+      * {
+        box-sizing: border-box;
+      }
+
+      html {
+        scroll-behavior: smooth;
+      }
+
+      body {
+        margin: 0;
+        background: var(--paper);
+        color: var(--ink);
+        font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont,
+          "Segoe UI", sans-serif;
+        line-height: 1.6;
+      }
+
+      a {
+        color: inherit;
+      }
+
+      a:focus-visible,
+      button:focus-visible {
+        outline: 3px solid rgba(8, 127, 140, 0.32);
+        outline-offset: 3px;
+      }
+
+      img {
+        max-width: 100%;
+      }
+
+      .site-header {
+        align-items: center;
+        background: rgba(251, 252, 254, 0.92);
+        border-bottom: 1px solid var(--line);
+        display: flex;
+        gap: 24px;
+        justify-content: space-between;
+        padding: 14px clamp(18px, 4vw, 56px);
+        position: sticky;
+        top: 0;
+        z-index: 10;
+        backdrop-filter: blur(14px);
+      }
+
+      .brand {
+        align-items: center;
+        display: inline-flex;
+        font-weight: 800;
+        gap: 10px;
+        text-decoration: none;
+      }
+
+      .brand-mark {
+        align-items: center;
+        background: var(--black);
+        color: #ffffff;
+        display: inline-flex;
+        font-size: 0.85rem;
+        height: 38px;
+        justify-content: center;
+        width: 38px;
+      }
+
+      .nav-links {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 8px 18px;
+      }
+
+      .nav-links a {
+        color: var(--muted);
+        font-size: 0.94rem;
+        font-weight: 700;
+        text-decoration: none;
+        transition: color 180ms ease;
+      }
+
+      .nav-links a:hover,
+      .nav-links a:focus-visible {
+        color: var(--ink);
+      }
+
+      .hero {
+        align-items: center;
+        display: grid;
+        gap: clamp(28px, 6vw, 76px);
+        grid-template-columns: minmax(0, 1fr) minmax(300px, 0.82fr);
+        min-height: calc(100vh - 67px);
+        padding: clamp(42px, 7vw, 88px) clamp(18px, 4vw, 56px);
+      }
+
+      .hero-copy {
+        max-width: 760px;
+      }
+
+      .eyebrow {
+        color: var(--teal);
+        font-size: 0.75rem;
+        font-weight: 900;
+        letter-spacing: 0.12em;
+        margin: 0 0 10px;
+        text-transform: uppercase;
+      }
+
+      h1,
+      h2,
+      h3,
+      p {
+        margin-top: 0;
+      }
+
+      h1 {
+        font-size: clamp(3rem, 8vw, 6.8rem);
+        line-height: 0.96;
+        margin-bottom: 18px;
+      }
+
+      h2 {
+        font-size: clamp(2rem, 4vw, 3.2rem);
+        line-height: 1.05;
+        margin-bottom: 14px;
+      }
+
+      h3 {
+        font-size: 1.25rem;
+        line-height: 1.2;
+        margin-bottom: 10px;
+      }
+
+      .role-line {
+        color: var(--coral);
+        font-size: clamp(1rem, 2vw, 1.25rem);
+        font-weight: 800;
+        margin-bottom: 18px;
+      }
+
+      .intro,
+      .section-heading p:last-child,
+      .project-description,
+      .muted-copy {
+        color: var(--muted);
+      }
+
+      .intro {
+        font-size: 1.08rem;
+        max-width: 66ch;
+      }
+
+      .hero-actions,
+      .button-row {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 12px;
+      }
+
+      .hero-actions {
+        margin-top: 28px;
+      }
+
+      .button {
+        align-items: center;
+        border: 1px solid var(--ink);
+        display: inline-flex;
+        font-weight: 800;
+        gap: 10px;
+        min-height: 46px;
+        padding: 11px 18px;
+        text-decoration: none;
+        transition: background-color 180ms ease, color 180ms ease, transform 180ms ease,
+          box-shadow 180ms ease;
+      }
+
+      .button:hover,
+      .button:focus-visible {
+        box-shadow: 0 12px 24px rgba(17, 24, 39, 0.14);
+        transform: translateY(-2px);
+      }
+
+      .button.primary {
+        background: var(--ink);
+        color: #ffffff;
+      }
+
+      .button.secondary {
+        background: #ffffff;
+      }
+
+      .button.soft {
+        background: transparent;
+        border-color: var(--line);
+        color: var(--muted);
+      }
+
+      .editor-preview {
+        background: var(--black);
+        box-shadow: var(--shadow);
+        color: #ffffff;
+        overflow: hidden;
+      }
+
+      .profile-photo {
+        aspect-ratio: 1 / 1;
+        background: #111827;
+        display: block;
+        object-fit: cover;
+        width: 100%;
+      }
+
+      .photo-fallback {
+        align-items: center;
+        aspect-ratio: 1 / 1;
+        background: linear-gradient(135deg, var(--black), var(--teal));
+        color: #ffffff;
+        display: flex;
+        flex-direction: column;
+        font-weight: 900;
+        gap: 8px;
+        justify-content: center;
+        text-align: center;
+      }
+
+      .photo-fallback strong {
+        font-size: clamp(3rem, 8vw, 5.5rem);
+        line-height: 1;
+      }
+
+      .photo-fallback span {
+        color: rgba(255, 255, 255, 0.76);
+        font-size: 0.9rem;
+      }
+
+      .preview-topbar {
+        align-items: center;
+        border-bottom: 1px solid rgba(255, 255, 255, 0.12);
+        display: flex;
+        gap: 8px;
+        padding: 14px;
+      }
+
+      .preview-topbar span {
+        background: rgba(255, 255, 255, 0.36);
+        border-radius: 999px;
+        height: 10px;
+        width: 10px;
+      }
+
+      .timeline {
+        display: grid;
+        gap: 10px;
+        padding: 18px;
+      }
+
+      .track {
+        display: block;
+        height: 18px;
+      }
+
+      .track.long {
+        background: var(--teal);
+        width: 88%;
+      }
+
+      .track.medium {
+        background: var(--gold);
+        width: 68%;
+      }
+
+      .track.short {
+        background: var(--coral);
+        width: 48%;
+      }
+
+      .track.audio {
+        background: repeating-linear-gradient(
+          90deg,
+          rgba(255, 255, 255, 0.72) 0 8px,
+          rgba(255, 255, 255, 0.18) 8px 14px
+        );
+        width: 94%;
+      }
+
+      .section,
+      .contact-section {
+        padding: clamp(54px, 7vw, 92px) clamp(18px, 4vw, 56px);
+      }
+
+      .section-heading {
+        max-width: 820px;
+        margin-bottom: 30px;
+      }
+
+      .trust-strip {
+        border-block: 1px solid var(--line);
+        display: grid;
+        gap: 1px;
+        grid-template-columns: repeat(4, minmax(0, 1fr));
+        padding: 0 clamp(18px, 4vw, 56px);
+      }
+
+      .trust-item {
+        background: var(--panel);
+        padding: 20px;
+      }
+
+      .trust-item strong {
+        display: block;
+        font-size: 1.05rem;
+        margin-bottom: 4px;
+      }
+
+      .trust-item span {
+        color: var(--muted);
+        display: block;
+        font-size: 0.94rem;
+      }
+
+      /* Featured demo reel sits directly below the hero for immediate proof of work. */
+      .demo-section {
+        border-top: 1px solid var(--line);
+        padding-top: clamp(46px, 6vw, 72px);
+      }
+
+      .demo-layout {
+        align-items: start;
+        display: grid;
+        gap: 28px;
+        grid-template-columns: minmax(0, 1.1fr) minmax(280px, 0.75fr);
+      }
+
+      .demo-links-panel {
+        background: var(--black);
+        box-shadow: var(--shadow);
+        color: #ffffff;
+        padding: clamp(24px, 4vw, 42px);
+      }
+
+      .demo-copy {
+        background: var(--panel);
+        border: 1px solid var(--line);
+        padding: clamp(22px, 3vw, 30px);
+      }
+
+      .demo-list {
+        color: var(--muted);
+        margin: 18px 0 0;
+        padding-left: 20px;
+      }
+
+      .demo-list li + li {
+        margin-top: 8px;
+      }
+
+      .project-grid {
+        display: grid;
+        gap: 18px;
+        grid-template-columns: repeat(4, minmax(0, 1fr));
+      }
+
+      .project-card,
+      .value-card,
+      .testimonial-card,
+      .workflow-step {
+        background: var(--panel);
+        border: 1px solid var(--line);
+        box-shadow: 0 10px 28px rgba(17, 24, 39, 0.07);
+      }
+
+      .project-card {
+        display: flex;
+        flex-direction: column;
+        min-width: 0;
+        transition: transform 180ms ease, box-shadow 180ms ease, border-color 180ms ease;
+      }
+
+      .project-card:hover,
+      .project-card:focus-within {
+        border-color: rgba(8, 127, 140, 0.45);
+        box-shadow: 0 18px 36px rgba(17, 24, 39, 0.12);
+        transform: translateY(-4px);
+      }
+
+      .link-preview {
+        background:
+          linear-gradient(135deg, rgba(8, 127, 140, 0.95), rgba(17, 24, 39, 0.98)),
+          var(--black);
+        color: #ffffff;
+        min-height: 190px;
+        padding: 22px;
+      }
+
+      .link-preview.accent {
+        background:
+          linear-gradient(135deg, rgba(217, 93, 57, 0.94), rgba(17, 24, 39, 0.98)),
+          var(--black);
+      }
+
+      .link-preview.warm {
+        background:
+          linear-gradient(135deg, rgba(199, 150, 47, 0.94), rgba(17, 24, 39, 0.98)),
+          var(--black);
+      }
+
+      .link-preview h3,
+      .demo-links-panel h3 {
+        margin-bottom: 8px;
+      }
+
+      .link-preview p,
+      .demo-links-panel p {
+        color: rgba(255, 255, 255, 0.76);
+        margin-bottom: 18px;
+      }
+
+      .link-preview .button-row a,
+      .demo-links-panel .button-row a {
+        background: #ffffff;
+        border: 1px solid rgba(255, 255, 255, 0.22);
+        color: var(--black);
+        font-weight: 900;
+        min-height: 42px;
+        padding: 10px 14px;
+        text-decoration: none;
+        transition: transform 180ms ease, box-shadow 180ms ease;
+      }
+
+      .link-preview .button-row a:hover,
+      .link-preview .button-row a:focus-visible,
+      .demo-links-panel .button-row a:hover,
+      .demo-links-panel .button-row a:focus-visible {
+        box-shadow: 0 10px 24px rgba(0, 0, 0, 0.18);
+        transform: translateY(-2px);
+      }
+
+      .project-content {
+        display: flex;
+        flex: 1;
+        flex-direction: column;
+        padding: 22px;
+      }
+
+      dl {
+        display: grid;
+        gap: 12px;
+        margin: 20px 0 0;
+      }
+
+      dl div {
+        border-top: 1px solid var(--line);
+        padding-top: 12px;
+      }
+
+      dt {
+        color: var(--teal);
+        font-size: 0.72rem;
+        font-weight: 900;
+        text-transform: uppercase;
+      }
+
+      dd {
+        margin: 2px 0 0;
+      }
+
+      .sample-note {
+        border-left: 4px solid var(--teal);
+        color: var(--muted);
+        font-weight: 700;
+        margin: 22px 0 0;
+        padding: 8px 0 8px 14px;
+      }
+
+      .conversion-section {
+        background: var(--black);
+        color: #ffffff;
+      }
+
+      .conversion-panel {
+        align-items: center;
+        display: grid;
+        gap: 30px;
+        grid-template-columns: minmax(0, 1fr) minmax(280px, 0.62fr);
+      }
+
+      .conversion-panel p {
+        color: rgba(255, 255, 255, 0.74);
+        max-width: 68ch;
+      }
+
+      .conversion-list {
+        display: grid;
+        gap: 12px;
+        margin: 24px 0 0;
+      }
+
+      .conversion-list div {
+        border: 1px solid rgba(255, 255, 255, 0.18);
+        padding: 16px;
+      }
+
+      .conversion-list strong {
+        display: block;
+        margin-bottom: 4px;
+      }
+
+      .conversion-list span {
+        color: rgba(255, 255, 255, 0.74);
+      }
+
+      .conversion-panel .button.primary {
+        background: #ffffff;
+        border-color: #ffffff;
+        color: var(--black);
+      }
+
+      .priority-card {
+        background: #ffffff;
+        color: var(--ink);
+        padding: clamp(22px, 3vw, 30px);
+      }
+
+      .priority-card p {
+        color: var(--muted);
+      }
+
+      .split-section {
+        align-items: start;
+        display: grid;
+        gap: 28px;
+        grid-template-columns: minmax(220px, 0.35fr) minmax(0, 1fr);
+      }
+
+      .skill-list,
+      .value-list {
+        list-style: none;
+        margin: 0;
+        padding: 0;
+      }
+
+      .skill-list {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 10px;
+      }
+
+      .skill-list li {
+        background: #ffffff;
+        border: 1px solid var(--line);
+        font-weight: 800;
+        padding: 10px 14px;
+      }
+
+      /* Job-fit cards, feedback, and workflow add professional proof without changing the minimalist tone. */
+      .value-grid,
+      .testimonial-grid {
+        display: grid;
+        gap: 18px;
+        grid-template-columns: repeat(4, minmax(0, 1fr));
+      }
+
+      .value-card,
+      .testimonial-card,
+      .workflow-step {
+        padding: clamp(20px, 3vw, 28px);
+      }
+
+      .value-card strong {
+        color: var(--coral);
+        display: block;
+        font-size: 1.35rem;
+        margin-bottom: 8px;
+      }
+
+      .testimonial-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+
+      blockquote {
+        margin: 0;
+      }
+
+      blockquote p {
+        color: var(--ink);
+        font-size: 1.05rem;
+      }
+
+      figcaption {
+        color: var(--teal);
+        font-weight: 900;
+        margin-top: 18px;
+      }
+
+      .workflow-list {
+        display: grid;
+        gap: 14px;
+        grid-template-columns: repeat(5, minmax(0, 1fr));
+      }
+
+      .workflow-step span {
+        color: var(--coral);
+        display: block;
+        font-size: 0.78rem;
+        font-weight: 900;
+        margin-bottom: 10px;
+        text-transform: uppercase;
+      }
+
+      .details-grid {
+        background: #eef3f6;
+        display: grid;
+        gap: 18px;
+        grid-template-columns: 1.3fr 1fr 1fr;
+      }
+
+      .detail-panel {
+        background: #ffffff;
+        border: 1px solid var(--line);
+        padding: clamp(22px, 3vw, 30px);
+      }
+
+      .date-range {
+        color: var(--coral);
+        font-weight: 900;
+      }
+
+      .detail-panel ul,
+      .value-list {
+        margin-top: 18px;
+        padding-left: 20px;
+      }
+
+      .detail-panel li + li,
+      .value-list li + li {
+        margin-top: 8px;
+      }
+
+      .availability-panel {
+        background: var(--panel);
+        border: 1px solid var(--line);
+        display: grid;
+        gap: 22px;
+        grid-template-columns: minmax(0, 1fr) auto;
+        padding: clamp(24px, 4vw, 40px);
+      }
+
+      .contact-section {
+        align-items: start;
+        background: var(--black);
+        color: #ffffff;
+        display: grid;
+        gap: 28px;
+        grid-template-columns: minmax(0, 1fr) minmax(280px, 0.8fr);
+      }
+
+      .contact-section p {
+        color: rgba(255, 255, 255, 0.74);
+        max-width: 60ch;
+      }
+
+      .contact-list {
+        display: grid;
+        font-style: normal;
+        gap: 12px;
+      }
+
+      .contact-list a {
+        align-items: center;
+        border: 1px solid rgba(255, 255, 255, 0.22);
+        display: flex;
+        font-weight: 800;
+        gap: 12px;
+        min-height: 52px;
+        min-width: 0;
+        overflow-wrap: anywhere;
+        padding: 12px 14px;
+        text-decoration: none;
+        transition: background-color 180ms ease, transform 180ms ease;
+      }
+
+      .contact-list a:hover,
+      .contact-list a:focus-visible {
+        background: rgba(255, 255, 255, 0.08);
+        transform: translateY(-2px);
+      }
+
+      .contact-list span {
+        align-items: center;
+        background: #ffffff;
+        color: var(--black);
+        display: inline-flex;
+        flex: 0 0 30px;
+        height: 30px;
+        justify-content: center;
+        width: 30px;
+      }
+
+      .contact-section .button.primary {
+        background: #ffffff;
+        border-color: #ffffff;
+        color: var(--black);
+        margin-top: 20px;
+      }
+
+      @media (prefers-reduced-motion: reduce) {
+        *,
+        *::before,
+        *::after {
+          scroll-behavior: auto !important;
+          transition-duration: 0.01ms !important;
+        }
+      }
+
+      @media (max-width: 1180px) {
+        .project-grid,
+        .value-grid,
+        .workflow-list {
+          grid-template-columns: repeat(2, minmax(0, 1fr));
+        }
+
+        .trust-strip {
+          grid-template-columns: repeat(2, minmax(0, 1fr));
+        }
+      }
+
+      @media (max-width: 920px) {
+        .hero,
+        .demo-layout,
+        .split-section,
+        .details-grid,
+        .availability-panel,
+        .contact-section,
+        .conversion-panel {
+          grid-template-columns: 1fr;
+        }
+
+        .hero {
+          min-height: auto;
+        }
+
+        .availability-panel {
+          align-items: start;
+        }
+      }
+
+      @media (max-width: 700px) {
+        .site-header {
+          align-items: flex-start;
+          flex-direction: column;
+        }
+
+        .nav-links {
+          width: 100%;
+        }
+
+        h1 {
+          font-size: 3.15rem;
+        }
+
+        .button {
+          justify-content: center;
+          width: 100%;
+        }
+
+        .project-grid,
+        .value-grid,
+        .testimonial-grid,
+        .workflow-list,
+        .trust-strip {
+          grid-template-columns: 1fr;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <header class="site-header" aria-label="Main navigation">
+      <a class="brand" href="#top" aria-label="Justine Mendoza home">
+        <span class="brand-mark" aria-hidden="true">JM</span>
+        <span>Justine Mendoza</span>
+      </a>
+      <nav class="nav-links" aria-label="Portfolio sections">
+        <a href="#about">About</a>
+        <a href="#demo-reel">Demo Reel</a>
+        <a href="#projects">Projects</a>
+        <a href="#why-hire-me">Job Fit</a>
+        <a href="#hire-me">Opportunities</a>
+        <a href="#workflow">Workflow</a>
+        <a href="#experience">Experience</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </header>
+
+    <main id="top">
+      <section class="hero" aria-labelledby="hero-title">
+        <div class="hero-copy">
+          <p class="eyebrow">Professional Video Editor Portfolio</p>
+          <h1 id="hero-title">Justine Mendoza</h1>
+          <p class="role-line">
+            Video Editor | Wedding Highlights | Commercial Ads | Social Media Content
+          </p>
+          <p class="intro">
+            I am a video editor building job-ready experience across wedding
+            highlights, business advertisements, commercial content, and short-form
+            social media. I focus on organized editing, clear storytelling, strong
+            pacing, and dependable delivery for teams that need polished video content.
+          </p>
+          <div class="hero-actions" aria-label="Primary actions">
+            <a class="button primary" href="#hire-me">
+              <span aria-hidden="true">&#9993;</span>
+              Open for Opportunities
+            </a>
+            <a class="button secondary" href="#demo-reel">
+              <span aria-hidden="true">&#9658;</span>
+              Watch My Work
+            </a>
+          </div>
+        </div>
+
+        <aside class="editor-preview" aria-label="Video editing timeline preview">
+          <div class="preview-topbar" aria-hidden="true">
+            <span></span>
+            <span></span>
+            <span></span>
+          </div>
+          <object
+            class="profile-photo"
+            data="justine-mendoza-photo.jpg"
+            type="image/jpeg"
+            aria-label="Portrait of Justine Mendoza"
+          >
+            <div class="photo-fallback" role="img" aria-label="Justine Mendoza portrait fallback">
+              <strong>JM</strong>
+              <span>Video Editor</span>
+            </div>
+          </object>
+          <div class="link-preview">
+            <h3>Production-Ready Mindset</h3>
+            <p>
+              Organized files, clear edit decisions, deadline awareness, and final
+              exports prepared for review or publishing.
+            </p>
+            <div class="button-row">
+              <a class="button primary" href="#demo-reel">
+                Watch Demo Reel
+              </a>
+            </div>
+          </div>
+          <div class="timeline" aria-hidden="true">
+            <span class="track long"></span>
+            <span class="track medium"></span>
+            <span class="track short"></span>
+            <span class="track audio"></span>
+          </div>
+        </aside>
+      </section>
+
+      <section class="section split-section" id="about" aria-labelledby="about-title">
+        <div class="section-heading">
+          <p class="eyebrow">About Me</p>
+          <h2 id="about-title">Professional Summary</h2>
+        </div>
+        <div>
+          <p class="intro">
+            I am an entry-level/junior-ready video editor with hands-on experience
+            editing wedding highlights, business ads, commercial videos, and short-form
+            social content. My strengths are pacing, storytelling, footage organization,
+            audio synchronization, captions, revisions, and preparing videos for online
+            delivery.
+          </p>
+          <p class="muted-copy">
+            I mainly edit in CapCut and support my workflow with Canva, Adobe
+            Photoshop, and Microsoft Office. I am comfortable learning new production
+            processes, following direction, collaborating with a team, and improving my
+            work through feedback.
+          </p>
+        </div>
+      </section>
+
+      <section class="trust-strip" aria-label="Job readiness highlights">
+        <div class="trust-item">
+          <strong>Deadline Aware</strong>
+          <span>Understands the importance of organized timelines and timely delivery.</span>
+        </div>
+        <div class="trust-item">
+          <strong>Team Ready</strong>
+          <span>Open to feedback, direction, revisions, and production standards.</span>
+        </div>
+        <div class="trust-item">
+          <strong>File Management</strong>
+          <span>Values organized footage, assets, exports, and version control.</span>
+        </div>
+        <div class="trust-item">
+          <strong>Open to Roles</strong>
+          <span>Available for entry-level, junior, part-time, and internship opportunities.</span>
+        </div>
+      </section>
+
+      <!-- Added section: the featured reel gives hiring teams the fastest proof of editing style. -->
+      <section class="section demo-section" id="demo-reel" aria-labelledby="demo-title">
+        <div class="section-heading">
+          <p class="eyebrow">Featured Demo Reel</p>
+          <h2 id="demo-title">Featured Demo Reel</h2>
+          <p>
+            A focused starting point for reviewing my editing style, including pacing,
+            story structure, transitions, music timing, and viewer engagement across
+            wedding, commercial, business, and short-form content.
+          </p>
+        </div>
+        <div class="demo-layout">
+          <div class="demo-links-panel" aria-label="Featured demo reel links">
+            <h3>Start Here: Watch the Reel</h3>
+            <p>
+              Use the YouTube or Drive link to view my work in a dedicated player. For
+              recruiters and hiring managers, this reel gives the fastest overview of
+              my pacing, storytelling, and current editing quality.
+            </p>
+            <div class="button-row">
+              <a
+                class="button primary"
+                href="https://www.youtube.com/watch?v=YLXBmXSvcuE"
+                target="_blank"
+                rel="noopener"
+                aria-label="Open featured demo reel on YouTube"
+              >
+                YouTube Link
+              </a>
+              <a
+                class="button secondary"
+                href="commercial-ads.mp4"
+                aria-label="Open featured demo reel Drive or MP4 link"
+              >
+                Drive Link
+              </a>
+            </div>
+          </div>
+          <div class="demo-copy">
+            <h3>Editing for clarity, emotion, and attention.</h3>
+            <p class="muted-copy">
+              I build each edit around the goal of the video, whether that means
+              preserving an important event, presenting a business clearly, or creating
+              short-form content that is easy to follow and ready for digital platforms.
+            </p>
+            <ul class="demo-list">
+              <li>Best first stop for screening my editing style.</li>
+              <li>Shows pacing, transitions, story flow, and delivery quality.</li>
+              <li>More samples are available if a hiring team needs a specific format.</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="projects" aria-labelledby="projects-title">
+        <div class="section-heading">
+          <p class="eyebrow">Selected Work</p>
+          <h2 id="projects-title">Best Video Projects</h2>
+          <p>
+            A focused selection of video projects showing editing workflow,
+            storytelling, pacing, clarity, retention, and platform-ready delivery.
+          </p>
+        </div>
+
+        <div class="project-grid">
+          <article class="project-card">
+            <div class="link-preview" aria-label="Wedding highlight project links">
+              <h3>Wedding Highlight Video</h3>
+              <p>Open this project through YouTube or the Drive link.</p>
+              <div class="button-row">
+                <a href="https://www.youtube.com/watch?v=H0ArWY6S0nc" target="_blank" rel="noopener">
+                  YouTube Link
+                </a>
+                <a href="wedding-highlight-video.mp4">Drive Link</a>
+              </div>
+            </div>
+            <div class="project-content">
+              <h3>Wedding Highlight Video</h3>
+              <p class="project-description">
+                Edited a wedding highlight with emotional pacing, clean sequencing, and
+                music-driven structure to keep the story clear and watchable from start
+                to finish.
+              </p>
+              <dl>
+                <div>
+                  <dt>Role</dt>
+                  <dd>Video Editor</dd>
+                </div>
+                <div>
+                  <dt>Project Value</dt>
+                  <dd>Improved story clarity by selecting key moments and shaping them into a complete highlight</dd>
+                </div>
+                <div>
+                  <dt>Focus</dt>
+                  <dd>Storytelling, pacing, audio sync, music timing, and clean transitions</dd>
+                </div>
+              </dl>
+            </div>
+          </article>
+
+          <article class="project-card">
+            <div class="link-preview accent" aria-label="Commercial ads project links">
+              <h3>Commercial Ads</h3>
+              <p>Open this project through YouTube or the Drive link.</p>
+              <div class="button-row">
+                <a href="https://www.youtube.com/watch?v=YLXBmXSvcuE" target="_blank" rel="noopener">
+                  YouTube Link
+                </a>
+                <a href="commercial-ads.mp4">Drive Link</a>
+              </div>
+            </div>
+            <div class="project-content">
+              <h3>Commercial Ads</h3>
+              <p class="project-description">
+                Shot and edited promotional content with clear visual flow, concise
+                pacing, and product-focused sequencing for online presentation.
+              </p>
+              <dl>
+                <div>
+                  <dt>Role</dt>
+                  <dd>Videographer and Video Editor</dd>
+                </div>
+                <div>
+                  <dt>Project Value</dt>
+                  <dd>Improved message clarity and presentation quality for business promotion</dd>
+                </div>
+                <div>
+                  <dt>Focus</dt>
+                  <dd>Visual flow, product clarity, transitions, audience attention, and export readiness</dd>
+                </div>
+              </dl>
+            </div>
+          </article>
+
+          <article class="project-card">
+            <div class="link-preview warm" aria-label="Social media short video project links">
+              <h3>Social Media Short Video</h3>
+              <p>Open this project through YouTube or the Drive link.</p>
+              <div class="button-row">
+                <a href="https://www.youtube.com/watch?v=VY7pnpxq_xI" target="_blank" rel="noopener">
+                  YouTube Link
+                </a>
+                <a href="social-media-short-video.mp4">Drive Link</a>
+              </div>
+            </div>
+            <div class="project-content">
+              <h3>Social Media Short Video</h3>
+              <p class="project-description">
+                Shot and edited short-form content with a direct hook, tight rhythm,
+                captions, and music timing to support retention and fast message
+                delivery on social platforms.
+              </p>
+              <dl>
+                <div>
+                  <dt>Role</dt>
+                  <dd>Videographer and Video Editor</dd>
+                </div>
+                <div>
+                  <dt>Project Value</dt>
+                  <dd>Structured the edit for quick comprehension, stronger retention, and platform-ready viewing</dd>
+                </div>
+                <div>
+                  <dt>Focus</dt>
+                  <dd>Hook, captions, pacing, rhythm, viewer retention, and mobile readability</dd>
+                </div>
+              </dl>
+            </div>
+          </article>
+
+          <article class="project-card">
+            <div class="link-preview" aria-label="Business ads project links">
+              <h3>Business Ads</h3>
+              <p>Open this project through YouTube or the Drive link.</p>
+              <div class="button-row">
+                <a href="https://www.youtube.com/watch?v=b9yv8mT8FTo" target="_blank" rel="noopener">
+                  YouTube Link
+                </a>
+                <a href="business-ads.mp4">Drive Link</a>
+              </div>
+            </div>
+            <div class="project-content">
+              <h3>Business Ads</h3>
+              <p class="project-description">
+                Shot and edited a business-focused promotional video with organized
+                structure, steady pacing, and a polished presentation for digital use.
+              </p>
+              <dl>
+                <div>
+                  <dt>Role</dt>
+                  <dd>Videographer and Video Editor</dd>
+                </div>
+                <div>
+                  <dt>Project Value</dt>
+                  <dd>Created a clearer promotional edit that supports audience understanding and brand presentation</dd>
+                </div>
+                <div>
+                  <dt>Focus</dt>
+                  <dd>Business clarity, pacing, transitions, file export, and digital delivery</dd>
+                </div>
+              </dl>
+            </div>
+          </article>
+        </div>
+        <p class="sample-note">
+          Additional samples are available upon request for recruiters, agencies, and
+          hiring teams who want to review more work.
+        </p>
+      </section>
+
+      <!-- Added section: concise value proposition for employment and junior-role screening. -->
+      <section class="section" id="why-hire-me" aria-labelledby="why-title">
+        <div class="section-heading">
+          <p class="eyebrow">Job Fit</p>
+          <h2 id="why-title">Why I Am Ready for a Video Editing Role</h2>
+          <p>
+            I bring practical editing experience, a willingness to learn, and a
+            production mindset focused on deadlines, organization, feedback, and clear
+            final output.
+          </p>
+        </div>
+        <div class="value-grid">
+          <article class="value-card">
+            <strong>01</strong>
+            <h3>Production Discipline</h3>
+            <p class="muted-copy">Organized workflow for footage review, rough cuts, revisions, and exports.</p>
+          </article>
+          <article class="value-card">
+            <strong>02</strong>
+            <h3>Team Collaboration</h3>
+            <p class="muted-copy">Open to direction, feedback, revision notes, and shared creative goals.</p>
+          </article>
+          <article class="value-card">
+            <strong>03</strong>
+            <h3>Adaptable Editing</h3>
+            <p class="muted-copy">
+              Able to adjust pacing and tone for weddings, promotions, business
+              content, and short-form social media.
+            </p>
+          </article>
+          <article class="value-card">
+            <strong>04</strong>
+            <h3>Viewer-Focused Cuts</h3>
+            <p class="muted-copy">
+              Focused on clarity, retention, storytelling, and making each video easy
+              to follow.
+            </p>
+          </article>
+        </div>
+      </section>
+
+      <!-- Added section: testimonials create social proof while keeping the design restrained. -->
+      <section class="section" id="testimonials" aria-labelledby="testimonials-title">
+        <div class="section-heading">
+          <p class="eyebrow">Testimonials</p>
+          <h2 id="testimonials-title">Project Feedback</h2>
+        </div>
+        <div class="testimonial-grid">
+          <figure class="testimonial-card">
+            <blockquote>
+              <p>
+                "The wedding highlight felt natural and emotional. The edit included
+                the moments that mattered most and the final video was easy for our
+                family to enjoy."
+              </p>
+            </blockquote>
+            <figcaption>Wedding Project Feedback</figcaption>
+          </figure>
+          <figure class="testimonial-card">
+            <blockquote>
+              <p>
+                "Justine was easy to communicate with and open to revisions. The
+                promotional video gave our business a cleaner, more professional
+                presentation."
+              </p>
+            </blockquote>
+            <figcaption>Business Project Feedback</figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <!-- Added section: workflow shows hiring teams how the candidate approaches production. -->
+      <section class="section" id="workflow" aria-labelledby="workflow-title">
+        <div class="section-heading">
+          <p class="eyebrow">Editing Workflow</p>
+          <h2 id="workflow-title">My Editing Process</h2>
+          <p>
+            My workflow keeps projects organized from footage intake to final export,
+            with attention to team feedback, deadlines, file management, and platform
+            requirements.
+          </p>
+        </div>
+        <div class="workflow-list">
+          <article class="workflow-step">
+            <span>01</span>
+            <h3>Understanding the Brief</h3>
+            <p class="muted-copy">
+              I review goals, references, deadlines, target platform, and expected
+              deliverables.
+            </p>
+          </article>
+          <article class="workflow-step">
+            <span>02</span>
+            <h3>Reviewing and Organizing Assets</h3>
+            <p class="muted-copy">
+              I sort footage, audio, graphics, and references so the edit is easier to
+              manage.
+            </p>
+          </article>
+          <article class="workflow-step">
+            <span>03</span>
+            <h3>Crafting the First Edit</h3>
+            <p class="muted-copy">
+              I create a rough cut focused on structure, pacing, story, and message
+              clarity.
+            </p>
+          </article>
+          <article class="workflow-step">
+            <span>04</span>
+            <h3>Refinement</h3>
+            <p class="muted-copy">
+              I enhance the video through transitions, color adjustments, captions, and
+              audio synchronization while keeping the edit clean and consistent.
+            </p>
+          </article>
+          <article class="workflow-step">
+            <span>05</span>
+            <h3>Revisions and Delivery</h3>
+            <p class="muted-copy">
+              I apply feedback, prepare final exports, and keep files organized for
+              review or publishing.
+            </p>
+          </article>
+        </div>
+      </section>
+
+      <section class="section split-section" id="skills" aria-labelledby="skills-title">
+        <div class="section-heading">
+          <p class="eyebrow">Capabilities</p>
+          <h2 id="skills-title">Skills</h2>
+        </div>
+        <ul class="skill-list" aria-label="Video editing skills">
+          <li>CapCut</li>
+          <li>Video Editing</li>
+          <li>Production Workflow</li>
+          <li>File Management</li>
+          <li>Color Correction</li>
+          <li>Audio Editing</li>
+          <li>Captions</li>
+          <li>Export Preparation</li>
+          <li>Storytelling</li>
+          <li>Social Media Content Creation</li>
+          <li>Short-form Video Editing</li>
+          <li>Commercial Video Production</li>
+        </ul>
+      </section>
+
+      <section class="section details-grid" id="experience" aria-label="Experience, tools, and education">
+        <article class="detail-panel">
+          <p class="eyebrow">Experience</p>
+          <h2>Freelance Video Editor</h2>
+          <p class="date-range">2023 - Present</p>
+          <ul>
+            <li>
+              Edited wedding highlight films with attention to emotional pacing,
+              storytelling, audio sync, music timing, and smooth transitions.
+            </li>
+            <li>
+              Shot and edited promotional videos designed to present products, services,
+              and business messages clearly.
+            </li>
+            <li>
+              Adapted editing styles for weddings, business advertisements, commercial
+              videos, and short-form social content.
+            </li>
+            <li>
+              Managed footage review, file organization, revisions, deadlines, and
+              final delivery with clear communication and consistent follow-through.
+            </li>
+            <li>
+              Prepared platform-ready exports with attention to pacing, captions,
+              readability, and viewer engagement.
+            </li>
+          </ul>
+        </article>
+
+        <article class="detail-panel">
+          <p class="eyebrow">Tools I Use</p>
+          <h2>Editing Tools and Workflow</h2>
+          <p class="muted-copy">
+            CapCut is my primary editing software, supported by Canva, Adobe Photoshop,
+            and Microsoft Office for supporting visuals, simple graphics, file
+            organization, and presentation materials. I am comfortable learning new
+            tools and following team-specific production workflows.
+          </p>
+          <ul>
+            <li>CapCut</li>
+            <li>Canva</li>
+            <li>Adobe Photoshop</li>
+            <li>Microsoft Office</li>
+          </ul>
+        </article>
+
+        <article class="detail-panel">
+          <p class="eyebrow">Education</p>
+          <h2>BS Information Technology</h2>
+          <p>STI College</p>
+        </article>
+      </section>
+
+      <!-- Added section: employment-focused call to action for recruiters and hiring teams. -->
+      <section class="section conversion-section" id="hire-me" aria-labelledby="hire-title">
+        <div class="conversion-panel">
+          <div>
+            <p class="eyebrow">Open for Employment Opportunities</p>
+            <h2 id="hire-title">Ready to contribute as a junior video editor.</h2>
+            <p>
+              I am open to entry-level and junior video editor roles, part-time
+              creative work, and production support opportunities where I can help with
+              editing, organizing footage, preparing exports, and learning team
+              workflows.
+            </p>
+            <div class="conversion-list" aria-label="Employment readiness details">
+              <div>
+                <strong>Role Interest</strong>
+                <span>Entry-level video editor, junior editor, content editor, or production assistant support.</span>
+              </div>
+              <div>
+                <strong>Work Style</strong>
+                <span>Organized, feedback-ready, deadline-aware, and willing to learn team standards.</span>
+              </div>
+              <div>
+                <strong>Contact Priority</strong>
+                <span>Email is best for job opportunities, interview schedules, and portfolio review requests.</span>
+              </div>
+            </div>
+          </div>
+          <aside class="priority-card" aria-label="Employment opportunity call to action">
+            <p class="eyebrow">Contact Priority</p>
+            <h3>Interested in discussing a role?</h3>
+            <p>
+              I am ready to discuss entry-level roles, junior editing positions,
+              internships, part-time work, or trial editing tasks that match my current
+              skill level.
+            </p>
+            <a class="button primary" href="mailto:mendozajustine091@gmail.com">
+              Contact for Opportunities
+            </a>
+          </aside>
+        </div>
+      </section>
+
+      <!-- Added section: clear availability statement for employment opportunities. -->
+      <section class="section" id="availability" aria-labelledby="availability-title">
+        <div class="availability-panel">
+          <div>
+            <p class="eyebrow">Availability</p>
+            <h2 id="availability-title">Open for Employment Opportunities</h2>
+            <p class="muted-copy">
+              I am currently open to entry-level video editing roles, junior editor
+              roles, part-time creative roles, internships, and production support work
+              that can help me grow in a professional editing environment.
+            </p>
+          </div>
+          <a class="button primary" href="#contact" aria-label="Contact Justine about availability">
+            Contact About Roles
+          </a>
+        </div>
+      </section>
+
+      <section class="contact-section" id="contact" aria-labelledby="contact-title">
+        <div>
+          <p class="eyebrow">Employment Contact</p>
+          <h2 id="contact-title">Open for Video Editing Roles</h2>
+          <p>
+            If you are hiring for an entry-level or junior video editor, I would be
+            glad to share more samples, discuss my workflow, and explain how I can
+            support your production or content team.
+          </p>
+          <a class="button primary" href="mailto:mendozajustine091@gmail.com">
+            Contact for Opportunities
+          </a>
+        </div>
+        <address class="contact-list" aria-label="Contact information">
+          <a href="mailto:mendozajustine091@gmail.com" aria-label="Email Justine Mendoza">
+            <span aria-hidden="true">&#9993;</span>
+            mendozajustine091@gmail.com
+          </a>
+          <a href="tel:+639455843961" aria-label="Call Justine Mendoza">
+            <span aria-hidden="true">&#9742;</span>
+            09455843961
+          </a>
+          <a
+            href="https://www.facebook.com/justine.villarmendoza"
+            target="_blank"
+            rel="noopener"
+            aria-label="Open Justine Mendoza Facebook profile"
+          >
+            <span aria-hidden="true">f</span>
+            Facebook: Justine Mendoza
+          </a>
+        </address>
+      </section>
+    </main>
+  </body>
+</html>
